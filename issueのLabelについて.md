@@ -1,4 +1,8 @@
-* issueにはlabelと呼ばれるものを付けることができます。  
+* issueにはlabelと呼ばれるものを付けることができます。 
+
+![16](https://cloud.githubusercontent.com/assets/24519776/23457327/c9239734-feba-11e6-8767-b29c489d681a.png)   
+^この図ではissueのタイトルの横についている  
+
 これはそのissueがどの議論のカテゴリに含まれるかを明確にする役割があります。  
 現在、このprojectでは以下の8つのlabelがあります。  
 
