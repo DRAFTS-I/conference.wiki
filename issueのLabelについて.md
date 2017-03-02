@@ -3,8 +3,8 @@
 ![16](https://cloud.githubusercontent.com/assets/24519776/23457327/c9239734-feba-11e6-8767-b29c489d681a.png)   
 ^この図ではissueのタイトルの横についている  
 
-これはそのissueがどの議論のカテゴリに含まれるかを明確にする役割があります。  
-現在、このprojectでは以下の10個のlabelがあります。  
+これはそのissueがどのカテゴリの議論に含まれるかを明確にする役割があり、  
+現在はこのprojectでは以下の10個のlabelがあります。  
 
 1. bug -> バグ、重大な欠陥
 2. enhancement -> 新しい機能・システムの実装
